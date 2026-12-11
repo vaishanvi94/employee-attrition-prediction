@@ -21,8 +21,8 @@ This project analyzes employee data and predicts employee attrition using Machin
 
 ## Project Files
 - `Employee_Attrition_Analysis.ipynb` – Data analysis and model development.
-- `app (1).py` – Streamlit application.
-- `employee_attrition_model (1).pkl` – Trained Machine Learning model.
+- `app.py` – Streamlit application.
+- `employee_attrition_model.pkl` – Trained Machine Learning model.
 
 ## Model Evaluation
 The project evaluates models using:
@@ -36,7 +36,7 @@ The project evaluates models using:
 ## How to Run
 ```bash
 pip install streamlit pandas scikit-learn joblib
-streamlit run app (1).py
+streamlit run app.py
 ```
 
 ## Conclusion
